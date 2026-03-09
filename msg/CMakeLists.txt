@@ -250,6 +250,7 @@ set(msg_files
 	Vtx.msg
 	WheelEncoders.msg
 	YawEstimatorStatus.msg
+	jcfh_uuid.msg
 	versioned/ActuatorMotors.msg
 	versioned/ActuatorServos.msg
 	versioned/AirspeedValidated.msg
