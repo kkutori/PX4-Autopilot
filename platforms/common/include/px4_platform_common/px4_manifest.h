@@ -61,6 +61,7 @@ typedef struct  {
 #if defined(CONFIG_MTD_MX25L)
 		SPI_DRIVER_MX25L   = 1,  /* Macronix MX25L NOR flash */
 #endif
+		SPI_DRIVER_W25     = 2,  /* Winbond W25 SPI NOR flash */
 	} spi_driver;
 
 	uint32_t devid;
